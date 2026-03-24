@@ -14,7 +14,7 @@ Indie developer shipping apps, games, and developer tools across iOS, Android, a
 
 ## ⚡ Highlights
 
-- **88+ ⭐ on [claude-ground](https://github.com/akinalpfdn/claude-ground)** — an opinionated rules & workflow system for Claude Code, featured in the community
+- **100+ ⭐ on [claude-ground](https://github.com/akinalpfdn/claude-ground)** — an opinionated rules & workflow system for Claude Code, featured in the community
 - **12+ published apps** across App Store, Google Play, and macOS — shipped in under 4 months
 - **4+ years enterprise backend** — BPM platforms, complex SQL reporting, workflow engines serving thousands of users at Alfa Çözüm
 - **Native across the board** — Swift (iOS/macOS), Kotlin (Android), .NET & Spring Boot (backend)
@@ -23,7 +23,7 @@ Indie developer shipping apps, games, and developer tools across iOS, Android, a
 
 ## 🔥 Open Source
 
-### [claude-ground](https://github.com/akinalpfdn/claude-ground) ⭐ 88+
+### [claude-ground](https://github.com/akinalpfdn/claude-ground) ⭐ 100+
 > Opinionated rules, phases, and project scaffolding for Claude Code.
 
 A structured workflow system that brings discipline to AI-assisted development — phase management, decision logging, language-specific rules for 9+ languages, and one-command setup. No dependencies.
@@ -115,5 +115,5 @@ At **Alfa Çözüm**, building large-scale BPM and workflow platforms for enterp
 ---
 
 <p align="center">
-  <i>I shipped 12+ apps in 4 months, built an open-source tool with 88+ stars, and still have a day job. Let's build something together.</i>
+  <i>I shipped 12+ apps in 4 months, built an open-source tool with 100+ stars, and still have a day job. Let's build something together.</i>
 </p>
